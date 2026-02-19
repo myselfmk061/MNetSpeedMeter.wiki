@@ -8,7 +8,7 @@
 
 Real-time Network Speed Monitor for Windows
 
-[📥 Download](https://github.com/YOUR_USERNAME/MNetSpeedMeter/releases) | [🐛 Report Bug](https://github.com/YOUR_USERNAME/MNetSpeedMeter/issues) | [💡 Request Feature](https://github.com/YOUR_USERNAME/MNetSpeedMeter/discussions)
+[📥 Download](https://github.com/myselfmk061/MNetSpeedMeter/releases) | [🐛 Report Bug](https://github.com/myselfmk061/MNetSpeedMeter/issues) | [💡 Request Feature](https://github.com/myselfmk061/MNetSpeedMeter/discussions)
 
 </div>
 
@@ -70,12 +70,12 @@ Real-time Network Speed Monitor for Windows
 
 ## 🆘 Need Help?
 
-- 💬 [Discussions](https://github.com/YOUR_USERNAME/MNetSpeedMeter/discussions) - Ask questions
-- 🐛 [Issues](https://github.com/YOUR_USERNAME/MNetSpeedMeter/issues) - Report bugs
-- 📧 Email: your.email@example.com
+- 💬 [Discussions](https://github.com/myselfmk061/MNetSpeedMeter/discussions) - Ask questions
+- 🐛 [Issues](https://github.com/myselfmk061/MNetSpeedMeter/issues) - Report bugs
+- 📧 Email: myselfmk061+github@gmail.com
 
 ---
 
-**Last Updated:** 2024-12-XX
+**Last Updated:** 2024-2-18
 
 **Version:** 1.0.0
