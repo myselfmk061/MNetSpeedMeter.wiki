@@ -400,7 +400,7 @@ Mar 15 Jun 30 Sep 30 Dec 31
 
 ### Community Requested Features
 
-Vote on features you want: [GitHub Discussions](https://github.com/YOUR_USERNAME/MNetSpeedMeter/discussions)
+Vote on features you want: [GitHub Discussions](https://github.com/myselfmk061/MNetSpeedMeter/discussions)
 
 **Top Voted Features:**
 
@@ -417,7 +417,7 @@ Vote on features you want: [GitHub Discussions](https://github.com/YOUR_USERNAME
 | Network adapter selection | 55 | ✅ Approved | v1.5 |
 | ISP throttle detection | 50 | 🔵 Planned | v2.5 |
 
-**Submit your feature request:** [New Discussion](https://github.com/YOUR_USERNAME/MNetSpeedMeter/discussions/new)
+**Submit your feature request:** [New Discussion](https://github.com/myselfmk061/MNetSpeedMeter/discussions/new)
 
 ---
 
@@ -457,3 +457,177 @@ Vote on features you want: [GitHub Discussions](https://github.com/YOUR_USERNAME
 ## 📅 Release Schedule
 
 ### 2026 Timeline
+
+
+
+
+**GA = General Availability (Stable Release)**
+
+### Release Cycle
+
+Each version follows:
+1. **Planning** (2 weeks)
+2. **Development** (4-8 weeks)
+3. **Alpha Testing** (1 week) - Internal
+4. **Beta Testing** (2 weeks) - Community
+5. **Release Candidate** (1 week)
+6. **General Availability** (Stable release)
+
+---
+
+## 🎯 Success Metrics
+
+### Version 1.1 Goals
+- [ ] 5,000+ downloads
+- [ ] 100+ GitHub stars
+- [ ] < 5 critical bugs
+- [ ] 4.5+ user rating
+
+### Version 1.5 Goals
+- [ ] 15,000+ downloads
+- [ ] 250+ GitHub stars
+- [ ] Featured on Windows App Store (if submitted)
+- [ ] 10+ community contributors
+
+### Version 2.0 Goals
+- [ ] 50,000+ downloads
+- [ ] 500+ GitHub stars
+- [ ] 1,000+ premium users
+- [ ] Featured in tech publications
+
+---
+
+## 🤝 How to Contribute to Roadmap
+
+### Suggest Features
+
+**Method 1: GitHub Discussions**
+1. Go to [Discussions](https://github.com/myselfmk061/MNetSpeedMeter/discussions)
+2. Click "New Discussion"
+3. Category: "Ideas"
+4. Describe your feature
+
+**Method 2: GitHub Issues**
+1. Create new issue
+2. Label: "feature-request"
+3. Explain use case and benefits
+
+**Method 3: Community Vote**
+- Upvote existing feature requests
+- Comment with your use case
+- Share with others to get more votes
+
+### Become a Contributor
+
+**Ways to help:**
+- 💻 Code contributions (features, bug fixes)
+- 🎨 UI/UX design
+- 📝 Documentation
+- 🌍 Translations
+- 🧪 Testing (alpha/beta)
+- 💡 Feature ideas
+
+---
+
+## 📈 Long-Term Vision (3-5 Years)
+
+### By 2027
+
+**User Base:**
+- 100,000+ active users
+- 1,000+ GitHub stars
+- Top 10 network monitoring tools on Windows
+
+**Platform:**
+- Windows desktop ✅
+- Android app ✅
+- iOS app ✅
+- Web dashboard ✅
+- Browser extension 🔵
+- Linux version 🔵
+
+**Business Model:**
+- Free tier (core features)
+- Premium ($4.99/year) - Cloud sync, mobile apps
+- Business ($99/year/team) - Team features, support
+- Enterprise (custom pricing) - On-premise, SLA
+
+**Team:**
+- 2-3 core developers
+- 5-10 regular contributors
+- Active community of testers
+
+---
+
+## 🔄 Roadmap Updates
+
+**This roadmap is a living document!**
+
+**Update Frequency:**
+- Reviewed: Monthly
+- Updated: Quarterly
+- Major revisions: After each release
+
+**Last Updated:** Jan 2026
+
+**Next Review:** January 2025
+
+---
+
+## 📬 Feedback & Questions
+
+**Have questions about the roadmap?**
+
+- 💬 [Start a Discussion](https://github.com/myselfmk061/MNetSpeedMeter/discussions)
+- 📧 Email: myselfmk061+github@gmail.com
+
+**Want to prioritize a feature?**
+Vote in [Feature Requests](https://github.com/myselfmk061/MNetSpeedMeter/discussions/categories/ideas)
+
+---
+
+## 📜 Version History
+
+| Version | Release Date | Highlights |
+|---------|--------------|------------|
+| **v1.0.0** | Dec 2026 | 🎉 Initial release - Core features |
+| **v1.1.0** | Mar 2025 | 💾 Settings persistence, Export, Dark theme |
+| **v1.5.0** | Jun 2025 | 📊 Graphs, Multi-adapter, Speed test |
+| **v2.0.0** | Sep 2025 | ☁️ Cloud sync, Mobile app, AI features |
+| **v2.5.0** | Dec 2025 | 📈 Analytics, Business tools |
+| **v3.0.0** | 2026+ | 🔮 Next-gen features |
+
+---
+
+## 🎯 Our Promise
+
+**We commit to:**
+- ✅ Regular updates (minimum quarterly)
+- ✅ Listen to community feedback
+- ✅ Maintain backward compatibility
+- ✅ Keep core features free forever
+- ✅ Open source transparency
+- ✅ No ads, ever
+- ✅ Privacy-first approach
+
+---
+
+<div align="center">
+
+**Thank you for being part of MNetSpeedMeter journey!** 🚀
+
+⭐ Star the repo | 👁️ Watch for updates | 🔀 Fork and contribute
+
+**Together, we're building the best network monitor for Windows!**
+
+---
+
+[🏠 Back to Home](Home) | [📥 Download Latest](https://github.com/myselfmk061/MNetSpeedMeter/releases) | [🐛 Report Issue](https://github.com/myselfmk061/MNetSpeedMeter/issues)
+
+</div>
+
+---
+
+**License:** This roadmap is subject to change based on community feedback, technical feasibility, and project priorities.
+
+**© 2026 MNetSpeedMeter | Made with ❤️**
