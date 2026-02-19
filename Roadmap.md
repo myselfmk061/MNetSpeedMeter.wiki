@@ -1,13 +1,13 @@
 # MNetSpeedMeter Roadmap 🗺️
 
-Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec
+Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov jan
 ├───────┼───────┼───────┼───────┼───────┼───────┼───────┼───────┼───────┼───────┼───────┤
 │ │ │ │ │ │ │ │ │ │ │ │
 │ v1.1 Beta │ │ v1.5 Beta │ │ v2.0 Beta │ │ v2.5 Beta │
 │ │ v1.1│ │ │ v1.5│ │ │ v2.0│ │ │ v2.5│
 │ │ GA │ │ │ GA │ │ │ GA │ │ │ GA │
 └───────┴───────┴───────┴───────┴───────┴───────┴───────┴───────┴───────┴───────┴───────┘
-Mar 15 Jun 30 Sep 30 Dec 31
+Mar 15 Jun 30 Sep 30 jan 31
 **Long-term development plan and feature timeline**
 
 <div align="center">
@@ -297,7 +297,7 @@ Mar 15 Jun 30 Sep 30 Dec 31
 
 ---
 
-## 🌟 Version 2.5 - Q4 2026 (Oct-Dec)
+## 🌟 Version 2.5 - Q4 2026 (Oct-jan)
 
 **Theme:** Advanced Analytics & Business Tools
 
@@ -570,7 +570,7 @@ Each version follows:
 
 **Last Updated:** Jan 2026
 
-**Next Review:** January 2025
+**Next Review:** January 2026
 
 ---
 
@@ -590,11 +590,11 @@ Vote in [Feature Requests](https://github.com/myselfmk061/MNetSpeedMeter/discuss
 
 | Version | Release Date | Highlights |
 |---------|--------------|------------|
-| **v1.0.0** | Dec 2026 | 🎉 Initial release - Core features |
-| **v1.1.0** | Mar 2025 | 💾 Settings persistence, Export, Dark theme |
-| **v1.5.0** | Jun 2025 | 📊 Graphs, Multi-adapter, Speed test |
-| **v2.0.0** | Sep 2025 | ☁️ Cloud sync, Mobile app, AI features |
-| **v2.5.0** | Dec 2025 | 📈 Analytics, Business tools |
+| **v1.0.0** | jan 2026 | 🎉 Initial release - Core features |
+| **v1.1.0** | Mar 2026 | 💾 Settings persistence, Export, Dark theme |
+| **v1.5.0** | Jun 2026 | 📊 Graphs, Multi-adapter, Speed test |
+| **v2.0.0** | Sep 2026 | ☁️ Cloud sync, Mobile app, AI features |
+| **v2.5.0** | jan 2026 | 📈 Analytics, Business tools |
 | **v3.0.0** | 2026+ | 🔮 Next-gen features |
 
 ---
